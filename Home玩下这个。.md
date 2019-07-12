@@ -1,0 +1,2 @@
+Welcome to the 520musBot wiki!
+![](http://a3.qpic.cn/psb?/V126AJK623nm27/8ER1l1x7aIVdoPrUi*F5pJ5vGvCu2GURCLLCW5ydtJk!/b/dFIBAAAAAAAA&ek=1&kp=1&pt=0&bo=cgJYBAAAAAAAAAo!&tl=3&vuin=957801754&tm=1562932800&sce=60-4-3&rf=viewer_311)
